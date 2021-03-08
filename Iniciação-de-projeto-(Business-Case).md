@@ -1,5 +1,9 @@
 **Nome do Projeto:** PLGame
 
+**Gerente de Projeto:** Carla Lutz Dias.
+
+**Stakeholders:** Desenvolvedores, gestores, clientes, empresas de jogos.
+
 **Business Case:** 
 Com o constante crescimento na indústria de jogos, a diversificação dos mesmos vem de uma maneira mais abrangente satisfazendo assim o maior número de consumidores. Há inúmeras plataformas digitais que fornecem serviços facilitados como atualização automática de jogos, e preços acessíveis aos usuários. Entretanto nem todos os tipos de preferência conseguem ser atingidas dessa maneira.
 
@@ -12,7 +16,7 @@ do usuário, se tornando assim uma amostra única para cada consumidor facilitan
 
 **Custo mensal estimado por integrante:** R$1300,00
 
-**Investimento inicial:** R$15.600,00
+**Investimento inicial:** R$ 88.059,63
 
 **Benefícios:**
 Identificamos que o maior benefício que esse projeto pode trazer aos usuários futuros da aplicação é a economia de tempo e a facilidade de localização de jogos relacionados às suas preferências. Como o ato de jogar é uma atividade de lazer, a otimização dessa atividade resulta indiretamente em uma melhora de qualidade de vida do usuário.
@@ -27,15 +31,24 @@ Para estimarmos o churn rate, ou seja, a taxa de cancelamento de clientes da apl
 Dessa forma, usaremos esses valores como parâmetros para estimar qual será o churn rate da nossa aplicação. Uma vez que trata-se de uma aplicação de gerenciamento de escolha de jogos com poucos produtos similares já existentes no mercado, trabalharemos com a hipótese otimista de um churn rate mensal de 10% no primeiro ano e 8% no segundo ano, para a nossa projeção de 24 meses.
 
 **Custo de aquisição de clientes (CAC):**
-Para calcular o custo de aquisição de clientes, tomaremos como base um investimento mensal de RS500,00 em marketing. Chegamos nesse valor considerando o custo médio de pacotes de anúncios em plataformas como Facebook, Instagram e Google Adds (Facebook e Instagram apresentam custo diário a partir de R$5,00 enquanto no Google Adds esses valores vão de R$10,00 a R$15,00 diários)[2]. Com isso, considerando os pacotes mais baratos, teríamos um gasto aproximado de R$150,00 mensais em anúncios no Facebook e Instagram e o valor restante em anúncios no Google Adds. Para o cálculo, utilizaremos a fórmula: valor investido mensal em marketing / nº de novos clientes no mês.
+Para calcular o custo de aquisição de clientes, tomaremos como base um investimento de R$500,00 em marketing, incrementando 5% em cima do gasto no mês anterior. Chegamos nesse valor considerando o custo médio de pacotes de anúncios em plataformas como Facebook, Instagram e Google Adds (Facebook e Instagram apresentam custo diário a partir de R$5,00 enquanto no Google Adds esses valores vão de R$10,00 a R$15,00 diários)[2]. Com isso, considerando os pacotes mais baratos, teríamos um gasto aproximado de R$150,00 mensais em anúncios no Facebook e Instagram e o valor restante em anúncios no Google Adds. Para o cálculo, utilizaremos a fórmula: valor investido mensal em marketing / nº de novos clientes no mês. Decidimos estipular um cenário de aquisição de clientes onde a cada mês o número cresce 20%.
 
-**Valor Presente Líquido:**
+**Receitas:**
+As fontes de receita do produto são anúncios Google Adsense, na modalidade Custo por Mil (CPM) e custo por clique (CPC), além de uma porcentagem na venda de jogos definida em 20% do preço da compra.
 
-**Período de Retorno:**
+**Valor Presente Líquido:** R$ 21.593,38
 
-**Índice Benefício-Custo:**
+**Período de Retorno:** 23 meses
+
+**Índice Benefício-Custo:** 1,25
 
 **Fluxo de Caixa (24 meses):**
+Receitas: R$ 110.978,83
+Despesas: R$ 88.059,63
+
+**Taxa Interna de Retorno:** 1%
+
+[Planilha com os dados da Análise](https://drive.google.com/file/d/13IcazRDxQrg5e1MtI2Il31Xa42eiyUYw/view?usp=sharing)
 
 **Referências:**
 
