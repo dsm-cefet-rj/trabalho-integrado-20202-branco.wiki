@@ -1,5 +1,8 @@
 # Escopo
 
+## EAP:
+![EAP](https://drive.google.com/file/d/1LuXofhwUDez4L1sXowaUrvbSxPKZpnI9/view?usp=sharing)
+
 # Cronograma
  Gerenciamento do Tempo do Projeto do Software PLGame
 * Início do Projeto: 11/02/2021
