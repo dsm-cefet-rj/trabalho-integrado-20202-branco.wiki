@@ -1,7 +1,7 @@
 # Escopo
 
 ## EAP:
-![EAP](https://drive.google.com/file/d/1LuXofhwUDez4L1sXowaUrvbSxPKZpnI9/view?usp=sharing)
+![EAP](https://github.com/dsm-cefet-rj/trabalho-integrado-20202-branco/blob/main/EAP.png)
 
 # Cronograma
  Gerenciamento do Tempo do Projeto do Software PLGame
