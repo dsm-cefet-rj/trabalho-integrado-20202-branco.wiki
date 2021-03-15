@@ -16,7 +16,7 @@ do usuário, se tornando assim uma amostra única para cada consumidor facilitan
 
 **Custo mensal estimado por integrante:** R$1300,00
 
-**Investimento inicial:** R$ 88.059,63
+**Investimento inicial:** R$ 134.202,50
 
 **Benefícios:**
 Identificamos que o maior benefício que esse projeto pode trazer aos usuários futuros da aplicação é a economia de tempo e a facilidade de localização de jogos relacionados às suas preferências. Como o ato de jogar é uma atividade de lazer, a otimização dessa atividade resulta indiretamente em uma melhora de qualidade de vida do usuário.
@@ -36,17 +36,17 @@ Para calcular o custo de aquisição de clientes, tomaremos como base um investi
 **Receitas:**
 As fontes de receita do produto são anúncios Google Adsense, na modalidade Custo por Mil (CPM) e custo por clique (CPC), além de uma porcentagem na venda de jogos definida em 20% do preço da compra.
 
-**Valor Presente Líquido:** R$ 21.593,38
+**Valor Presente Líquido:** -R$ 59.576,66
 
-**Período de Retorno:** 23 meses
+**Período de Retorno:** >24 meses
 
-**Índice Benefício-Custo:** 1,25
+**Índice Benefício-Custo:** 0,55
 
 **Fluxo de Caixa (24 meses):**
-Receitas: R$ 110.978,83
-Despesas: R$ 88.059,63
+Receitas: R$ 74.108,78
+Despesas: R$ 134.202,50
 
-**Taxa Interna de Retorno:** 1%
+**Taxa Interna de Retorno:** -3%
 
 [Planilha com os dados da Análise](https://drive.google.com/file/d/1nBXcGh7_wS7zYYuFPKaWxYwSmeIwflZT/view?usp=sharing)
 
